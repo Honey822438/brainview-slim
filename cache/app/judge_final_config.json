@@ -1,0 +1,19 @@
+{
+  "predictors": [
+    "clip",
+    "dino"
+  ],
+  "scoring": {
+    "type": "window",
+    "window_ms": [
+      250,
+      500
+    ]
+  },
+  "candidates": [
+    "Pixelated",
+    "Scene, bg 60%",
+    "Scene, bg 30%"
+  ],
+  "subject_tuned": "sub-01"
+}

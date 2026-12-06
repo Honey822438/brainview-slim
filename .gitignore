@@ -1,0 +1,3 @@
+cache/slim/
+__pycache__/
+*.pyc

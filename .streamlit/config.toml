@@ -1,0 +1,17 @@
+# BrainView colour theme: "Neural Pulse"
+# Dark background (the world of a blind person) with glowing cyan/violet accents
+# (like signals firing in the brain). Only changes the look, never the AI.
+
+[theme]
+base = "dark"
+primaryColor = "#00E5FF"              # neon cyan: buttons, sliders, highlights ("a signal firing")
+backgroundColor = "#070B18"           # deep space navy: the main page
+secondaryBackgroundColor = "#111833"  # dark blue-grey: cards, input boxes
+textColor = "#E6EAF5"                 # soft white: easy to read on a projector
+linkColor = "#8B5CF6"                 # electric violet: links
+borderColor = "#1F2A4D"               # thin borders around cards and widgets
+baseRadius = "0.75rem"                # rounded corners everywhere
+
+[theme.sidebar]
+backgroundColor = "#0D1328"           # slightly different dark blue so the sidebar stands apart
+secondaryBackgroundColor = "#16204A"

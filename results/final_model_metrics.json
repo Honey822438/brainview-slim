@@ -1,0 +1,133 @@
+{
+  "windows": [
+    "dinov2_b14",
+    "dinov2_b14",
+    "dinov2_b14",
+    "dinov2_b14",
+    "dinov2_b14",
+    "resnet_multi+clip_b32",
+    "resnet_multi+clip_b32",
+    "resnet_multi+clip_b32",
+    "resnet_multi+clip_b32",
+    "resnet_multi+clip_b32",
+    "resnet_multi+clip_b32",
+    "resnet_multi+clip_b32",
+    "resnet_multi+clip_b32",
+    "clip_b32",
+    "clip_b32",
+    "clip_b32",
+    "clip_b32",
+    "clip_b32",
+    "clip_b32",
+    "clip_b32"
+  ],
+  "window_ms": 50,
+  "sets": [
+    "dinov2_b14",
+    "resnet_multi+clip_b32",
+    "clip_b32"
+  ],
+  "eval_subjects": [
+    "sub-01",
+    "sub-02"
+  ],
+  "train_subjects": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "mlp_config": {
+    "lr": 3e-05,
+    "weight_decay": 1.0,
+    "in_dropout": 0.7,
+    "dropout": 0.5
+  },
+  "per_set": {
+    "dinov2_b14": {
+      "alpha": 100000.0,
+      "mlp_parameters_each": 11242456,
+      "mlp_epochs": [
+        [
+          169,
+          159
+        ],
+        [
+          170,
+          160
+        ],
+        [
+          176,
+          166
+        ]
+      ]
+    },
+    "resnet_multi+clip_b32": {
+      "alpha": 100000.0,
+      "mlp_parameters_each": 13077464,
+      "mlp_epochs": [
+        [
+          124,
+          114
+        ],
+        [
+          127,
+          117
+        ],
+        [
+          124,
+          114
+        ]
+      ]
+    },
+    "clip_b32": {
+      "alpha": 31622.776601683792,
+      "mlp_parameters_each": 10980312,
+      "mlp_epochs": [
+        [
+          176,
+          166
+        ],
+        [
+          197,
+          187
+        ],
+        [
+          196,
+          186
+        ]
+      ]
+    }
+  },
+  "test_metrics": {
+    "sub-01": {
+      "mean_pearson_r": 0.916516900062561,
+      "top1_accuracy": 0.065,
+      "top5_accuracy": 0.18,
+      "chance_top1": 0.005,
+      "chance_top5": 0.025,
+      "n_test_images": 200,
+      "image_specific_r": 0.41949814558029175,
+      "pct_of_ceiling": 0.5603393084176893,
+      "noise_ceiling_image_specific_r": 0.7486502183201977
+    },
+    "sub-02": {
+      "mean_pearson_r": 0.8534937500953674,
+      "top1_accuracy": 0.095,
+      "top5_accuracy": 0.25,
+      "chance_top1": 0.005,
+      "chance_top5": 0.025,
+      "n_test_images": 200,
+      "image_specific_r": 0.3961799740791321,
+      "pct_of_ceiling": 0.5440269505739014,
+      "noise_ceiling_image_specific_r": 0.728235933277196
+    }
+  }
+}
