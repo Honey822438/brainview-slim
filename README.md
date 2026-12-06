@@ -8,6 +8,8 @@ network trained on real EEG judge which version keeps the most brain-relevant in
 and shows the result as a simulated implant view. The EEG comes from **sighted** volunteers, so "brain similarity" is a proxy; the implant
 view is a simulation.
 
+**Live app:** https://brainview-slim-161.streamlit.app/
+
 This repository is the **slim version for Streamlit Community Cloud** (free CPU server, at most ~2.7 GB memory). The full version
 (GPU, open-vocabulary detector, video mode) is in the submitted project zip and runs live on the author's computer for the demo.
 
